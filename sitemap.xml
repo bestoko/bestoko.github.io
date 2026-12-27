@@ -11,6 +11,9 @@
     <loc>http://localhost:1313/tags/linux/</loc>
     <lastmod>2026-07-26T00:00:00+08:00</lastmod>
   </url><url>
+    <loc>http://localhost:1313/categories/growth/</loc>
+    <lastmod>2026-07-26T00:00:00+08:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/post/</loc>
     <lastmod>2026-07-26T00:00:00+08:00</lastmod>
   </url><url>
@@ -26,19 +29,16 @@
     <loc>http://localhost:1313/p/dameng-dem-xinchuang-linux-deployment-pitfalls/</loc>
     <lastmod>2026-07-26T00:00:00+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/categories/growth/</loc>
-    <lastmod>2026-07-26T00:00:00+08:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/tags/proxmox-virtual-environment/</loc>
     <lastmod>2025-12-14T23:28:34+08:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/pve/</loc>
     <lastmod>2025-12-14T23:28:34+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/p/install-pve-emmc/</loc>
+    <loc>http://localhost:1313/categories/tinker/</loc>
     <lastmod>2025-12-14T23:28:34+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/categories/tinker/</loc>
+    <loc>http://localhost:1313/p/install-pve-emmc/</loc>
     <lastmod>2025-12-14T23:28:34+08:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/fnos/</loc>
@@ -137,10 +137,10 @@
     <loc>http://localhost:1313/tags/android/</loc>
     <lastmod>2025-05-01T23:00:00+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/ios/</loc>
+    <loc>http://localhost:1313/categories/gadgets/</loc>
     <lastmod>2025-05-01T23:00:00+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/categories/gadgets/</loc>
+    <loc>http://localhost:1313/tags/ios/</loc>
     <lastmod>2025-05-01T23:00:00+08:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/p/androidios/</loc>
