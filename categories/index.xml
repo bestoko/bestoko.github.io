@@ -2,49 +2,49 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>Categories on Toko&#39;s blog</title>
-        <link>http://localhost:1313/categories/</link>
+        <link>https://bestoko.cc/categories/</link>
         <description>Recent content in Categories on Toko&#39;s blog</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>zh-cn</language>
-        <lastBuildDate>Sun, 26 Jul 2026 00:00:00 +0800</lastBuildDate><atom:link href="http://localhost:1313/categories/index.xml" rel="self" type="application/rss+xml" /><item>
-        <title>Notes</title>
-        <link>http://localhost:1313/categories/growth/</link>
-        <pubDate>Sun, 26 Jul 2026 00:00:00 +0800</pubDate>
+        <lastBuildDate>Sun, 27 Dec 2026 21:10:11 +0800</lastBuildDate><atom:link href="https://bestoko.cc/categories/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>Tinker</title>
+        <link>https://bestoko.cc/categories/tinker/</link>
+        <pubDate>Sun, 27 Dec 2026 21:10:11 +0800</pubDate>
         
-        <guid>http://localhost:1313/categories/growth/</guid>
-        <description>&lt;img src="http://localhost:1313/categories/growth/TakiShiina.png" alt="Featured image of post Notes" /&gt;</description>
+        <guid>https://bestoko.cc/categories/tinker/</guid>
+        <description>&lt;img src="https://bestoko.cc/categories/tinker/TomoriTakamatsu.png" alt="Featured image of post Tinker" /&gt;</description>
         </item>
         <item>
-        <title>Tinker</title>
-        <link>http://localhost:1313/categories/tinker/</link>
-        <pubDate>Sun, 14 Dec 2025 23:28:34 +0800</pubDate>
+        <title>Notes</title>
+        <link>https://bestoko.cc/categories/growth/</link>
+        <pubDate>Sun, 26 Jul 2026 00:00:00 +0800</pubDate>
         
-        <guid>http://localhost:1313/categories/tinker/</guid>
-        <description>&lt;img src="http://localhost:1313/categories/tinker/TomoriTakamatsu.png" alt="Featured image of post Tinker" /&gt;</description>
+        <guid>https://bestoko.cc/categories/growth/</guid>
+        <description>&lt;img src="https://bestoko.cc/categories/growth/TakiShiina.png" alt="Featured image of post Notes" /&gt;</description>
         </item>
         <item>
         <title>ACGN</title>
-        <link>http://localhost:1313/categories/acgn/</link>
+        <link>https://bestoko.cc/categories/acgn/</link>
         <pubDate>Sun, 01 Jun 2025 17:09:50 +0800</pubDate>
         
-        <guid>http://localhost:1313/categories/acgn/</guid>
-        <description>&lt;img src="http://localhost:1313/categories/acgn/RanaKaname.png" alt="Featured image of post ACGN" /&gt;</description>
+        <guid>https://bestoko.cc/categories/acgn/</guid>
+        <description>&lt;img src="https://bestoko.cc/categories/acgn/RanaKaname.png" alt="Featured image of post ACGN" /&gt;</description>
         </item>
         <item>
         <title>Gadgets</title>
-        <link>http://localhost:1313/categories/gadgets/</link>
+        <link>https://bestoko.cc/categories/gadgets/</link>
         <pubDate>Thu, 01 May 2025 23:00:00 +0800</pubDate>
         
-        <guid>http://localhost:1313/categories/gadgets/</guid>
-        <description>&lt;img src="http://localhost:1313/categories/gadgets/SoyoNagasaki.png" alt="Featured image of post Gadgets" /&gt;</description>
+        <guid>https://bestoko.cc/categories/gadgets/</guid>
+        <description>&lt;img src="https://bestoko.cc/categories/gadgets/SoyoNagasaki.png" alt="Featured image of post Gadgets" /&gt;</description>
         </item>
         <item>
         <title>Life</title>
-        <link>http://localhost:1313/categories/life/</link>
+        <link>https://bestoko.cc/categories/life/</link>
         <pubDate>Sat, 25 Mar 2023 23:31:05 +0800</pubDate>
         
-        <guid>http://localhost:1313/categories/life/</guid>
-        <description>&lt;img src="http://localhost:1313/categories/life/AnonChihaya.png" alt="Featured image of post Life" /&gt;</description>
+        <guid>https://bestoko.cc/categories/life/</guid>
+        <description>&lt;img src="https://bestoko.cc/categories/life/AnonChihaya.png" alt="Featured image of post Life" /&gt;</description>
         </item>
         
     </channel>

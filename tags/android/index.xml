@@ -2,22 +2,212 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>Android on Toko&#39;s blog</title>
-        <link>http://localhost:1313/tags/android/</link>
+        <link>https://bestoko.cc/tags/android/</link>
         <description>Recent content in Android on Toko&#39;s blog</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>zh-cn</language>
-        <lastBuildDate>Thu, 01 May 2025 23:00:00 +0800</lastBuildDate><atom:link href="http://localhost:1313/tags/android/index.xml" rel="self" type="application/rss+xml" /><item>
+        <lastBuildDate>Sun, 27 Dec 2026 21:10:11 +0800</lastBuildDate><atom:link href="https://bestoko.cc/tags/android/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>初入寨机圈之 安伯尼克 RG DDS 入手体验与折腾指北</title>
+        <link>https://bestoko.cc/p/gadgets/</link>
+        <pubDate>Sun, 27 Dec 2026 21:10:11 +0800</pubDate>
+        
+        <guid>https://bestoko.cc/p/gadgets/</guid>
+        <description>&lt;img src="https://bestoko.cc/p/gadgets/RGDDS&amp;3DS.jpg" alt="Featured image of post 初入寨机圈之 安伯尼克 RG DDS 入手体验与折腾指北" /&gt;&lt;h2 id=&#34;初见入手&#34;&gt;初见入手
+&lt;/h2&gt;&lt;p&gt;一直以来我都更喜欢在掌机上玩游戏。从高中省下伙食费买的 NDSL，到上大学做兼职前买的 3DS、后来买的 NS Lite，再到工作后买的 NS2，每一台都陪了我很久。不过之前我倒没怎么想过要买寨机（开源 Linux 掌机、Android 掌机之类的）。&lt;/p&gt;
+&lt;p&gt;今年年初一冲动买了个迷你龙 Linux 掌机，通关了几个宝可梦 GBA 改版就觉得索然无味了。虽说是 Linux 掌机，但也没啥可以折腾的地方，连 SSH 都没开，不拆机我是想不到什么玩法了，遂卖出。&lt;/p&gt;
+&lt;p&gt;直到 10 月份无意间刷到周哥（安伯尼克）发的 RG DDS 预告片，一下就来了兴趣。造型够像新 3DS，两块屏幕又刚好能跑 3DS 的 3 倍点对点（上屏 1200 × 720，下屏 960 × 720），再加上骁龙 G2 Gen 2 的性能，跑的还是安卓，第三方软件也不用太操心。评论区里甚至有人说，寨机圈的双屏大战到此结束了。&lt;/p&gt;
+&lt;p&gt;于是我很快就预订了低配版，想着通吃 3DS 及以下的复古平台。等发货的过程中又了解到 &lt;a class=&#34;link&#34; href=&#34;https://github.com/igawa6/eden-duo-companions&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;Eden Duo Companions&lt;/a&gt; 这个项目，发现不少 NS 游戏都能蹭上社区之前给 AYN Thor 适配的双屏伴侣包，用下屏显示额外的信息。考虑到低配版的 8G 内存玩部分 NS 游戏可能有些吃紧，于是又咬咬牙上了高配 12G 版（其实也算因祸得福，避了个雷）。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://bestoko.cc/p/gadgets/RG-DDS.png&#34;
+	width=&#34;1100&#34;
+	height=&#34;1120&#34;
+	srcset=&#34;https://bestoko.cc/p/gadgets/RG-DDS_hu_f0aa892247527d38.png 480w, https://bestoko.cc/p/gadgets/RG-DDS_hu_d94f38683119b524.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;RG-DDS&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;98&#34;
+		data-flex-basis=&#34;235px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;h3 id=&#34;小插曲azaharazahar-plusazahar-rf-&#34;&gt;小插曲：Azahar？Azahar Plus？Azahar RF !!
+&lt;/h3&gt;&lt;p&gt;买寨机很多时候都是冲动消费。安伯尼克跟其他寨机厂商比，优势就在于自家有工厂，能&lt;strong&gt;现货销售&lt;/strong&gt;，所以这次 DDS 搞预售，多少有点“违背祖宗的决定”那味儿了。不过想想当时的情况也不难理解，我猜周哥是怕友商 Retroid（沙雕）家的三款双屏掌机（Pocket Duo Lite、Duo Lite Plus、Duo）提前把市场吃下来了。&lt;/p&gt;
+&lt;p&gt;当时我觉得 Duo 系列的屏幕比例和 SoC 性能都差了点意思。3DS 游戏开到 3 倍分辨率，画面在我看来是有质变的，而&lt;strong&gt;当时&lt;/strong&gt;有些游戏一开到 3 倍，连系列里性能最好的 Duo 都跑不利索。&lt;/p&gt;
+&lt;p&gt;接着 Azahar 出手了。起因是安伯尼克在 DDS 的宣传视频里演示了 Azahar 的非官方分支（我印象里是 Azahar Plus）。Azahar 团队发声明，表示不会为 RG DDS 和安伯尼克的其他设备提供官方支持，跟这些设备有关的问题和 bug 也不会调查和修复。虽然我觉得此举更多是为了撇清关系，不过还是有些担心 DDS 后续的社区支持。毕竟安伯尼克家出厂系统的很多毛病都得靠社区解决，有些机器甚至全靠第三方系统救回口碑。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://bestoko.cc/p/gadgets/Azahr.png&#34;
+	width=&#34;950&#34;
+	height=&#34;1380&#34;
+	srcset=&#34;https://bestoko.cc/p/gadgets/Azahr_hu_1df4c87ed28fd478.png 480w, https://bestoko.cc/p/gadgets/Azahr_hu_3e8a1e59b1a31674.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;68&#34;
+		data-flex-basis=&#34;165px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;接着大的来了。另一个分支 &lt;a class=&#34;link&#34; href=&#34;https://github.com/rfandango/azahar-rf&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;Azahar RF&lt;/a&gt; 横空出世，专门针对高通的 Adreno GPU 做了优化。部分游戏编译着色器时没那么卡了，帧率也上去了。这下本来性能差点意思的中雕、大雕突然成了毕业机，甚至小雕也能摸一摸 1 倍分辨率的 3DS 游戏了。&lt;/p&gt;
+&lt;p&gt;反过来看 RG DDS，单玩 3DS 的话，开到 3 倍就已经点对点了，芯片多出来的那点性能对我来说也没那么值钱了。DDS 本身倒是没变，架不住友商的机器性价比一下子上去了。我对周哥的不满也开始慢慢积累。&lt;/p&gt;
+&lt;h3 id=&#34;糟糕的品控与灾难的宣发&#34;&gt;糟糕的品控与灾难的宣发
+&lt;/h3&gt;&lt;p&gt;【此处省略一些脏话】&lt;/p&gt;
+&lt;p&gt;【你问其他文本呢？除了脏话我没有什么想说的了。】&lt;/p&gt;
+&lt;h2 id=&#34;折腾改造&#34;&gt;折腾改造
+&lt;/h2&gt;&lt;p&gt;虽然过程比较曲折，但是我还是如愿以偿拿到手了，总体只能给个 60 分吧。&lt;/p&gt;
+&lt;p&gt;屏幕的可视角度比较差，从右下角往左上角看偏黄，从左下角往右上角看也偏黄。正面看偏色没那么明显了，但饱和度明显过高。我这台屏幕右边缺乏支撑，左高右低，贴上随机附带的那张厚厚的钢化膜后，用手一摸就更明显了。&lt;/p&gt;
+&lt;p&gt;不过机器跑的是安卓，这就好说了，我将把我的玩机经验带到寨机圈。XD&lt;/p&gt;
+&lt;h2 id=&#34;shizuku--root&#34;&gt;Shizuku &amp;amp; Root
+&lt;/h2&gt;&lt;p&gt;最开始是想让 Shizuku 在 DDS 上离线启动，省得每次重启都要连电脑或者开无线调试。&lt;/p&gt;
+&lt;p&gt;原厂系统自带了一个 &lt;code&gt;anbernicsu&lt;/code&gt;，掌机设置里也有执行 Root 脚本的功能。不过在 V1.5.25 上测试时，普通应用直接调用 &lt;code&gt;anbernicsu&lt;/code&gt;，执行到 &lt;code&gt;setgid&lt;/code&gt; 就会被拦下来。&lt;/p&gt;
+&lt;p&gt;所以我改了个 &lt;a class=&#34;link&#34; href=&#34;https://github.com/bestoko/Shizuku-DDS&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;Shizuku-DDS&lt;/a&gt;，配了一个启动脚本，借用原厂控制中心的权限来启动 Shizuku 服务。把 &lt;code&gt;Shizuku.sh&lt;/code&gt; 导入「掌机设置 → 高级 → Root 脚本」就行。缺点是每次重启后还得手动点一次运行。&lt;/p&gt;
+&lt;p&gt;后来为了装模块，还是给 DDS 做了 Root。用的是 KernelSU Next 的 LKM 方案，修补原厂的 &lt;code&gt;init_boot&lt;/code&gt;，让系统启动时加载对应的内核模块。在 KernelSU 里给 Shizuku 授权，再到 Shizuku 的设置里打开 Root 开机自启，原厂脚本就用不上了。&lt;/p&gt;
+&lt;p&gt;原厂分区备份、修补好的镜像和 OTA 更新包都放在 &lt;a class=&#34;link&#34; href=&#34;https://github.com/bestoko/RG-DDS-Root&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;RG-DDS-Root&lt;/a&gt; 里。DDS 是 A/B 双槽，保留 Root 升级时要先恢复当前槽的原厂 &lt;code&gt;init_boot&lt;/code&gt;，先别重启。等 OTA 装完，修补好目标槽的 &lt;code&gt;init_boot&lt;/code&gt; 再重启。具体步骤和各版本对应的文件也一起记在仓库里了。&lt;/p&gt;
+&lt;h2 id=&#34;缝缝补补&#34;&gt;缝缝补补
+&lt;/h2&gt;&lt;h3 id=&#34;屏幕偏黄饱和度偏高&#34;&gt;屏幕偏黄、饱和度偏高
+&lt;/h3&gt;&lt;p&gt;DDS 的屏幕看着有点偏黄，白底的界面尤其明显。另外就是颜色太艳，一开始想把饱和度调低一点，后来翻了下原厂的屏幕配置，发现上下屏其实都支持 sRGB 和 Display P3 两种输出色域，系统还有个单独的增艳开关。&lt;/p&gt;
+&lt;p&gt;我把这几项做成了一个 KernelSU 模块 &lt;a class=&#34;link&#34; href=&#34;https://github.com/bestoko/RG-DDS-Modules/tree/main/KernelSU/DDS-Color&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;DDS-Color&lt;/a&gt;。试着从 P3 切到 sRGB 后，查了下 Android 和高通显示硬件的输出状态，两边的色域确实都切过去了。&lt;/p&gt;
+&lt;p&gt;普通 SDR 游戏可以先用 sRGB，色彩模式选「自然」关掉系统增艳，觉得颜色还是太浓再单独调饱和度。偏黄的问题则是通过调整 RGB 增益来改善，蓝色保持不变，红色和绿色稍微降一点，代价是白色的亮度也会降一些。&lt;/p&gt;
+&lt;p&gt;调色界面做成了上屏看参考图、下屏调参数。上屏放张灰阶卡，边调边看白色和灰色有没有偏色，调完再换回游戏看看。现在两块屏共用一套参数，还不能分开校色。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://bestoko.cc/p/gadgets/DDS-Color.png&#34;
+	width=&#34;2048&#34;
+	height=&#34;2160&#34;
+	srcset=&#34;https://bestoko.cc/p/gadgets/DDS-Color_hu_1d1f7202a6427e21.png 480w, https://bestoko.cc/p/gadgets/DDS-Color_hu_3eb42f5e6877441a.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;DDS-Color 上屏参考图和下屏调色面板&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;94&#34;
+		data-flex-basis=&#34;227px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;h3 id=&#34;lcd-拖影&#34;&gt;LCD 拖影
+&lt;/h3&gt;&lt;p&gt;横版游戏里背景一滚动，物体边缘的拖影就比较明显。我在 &lt;a class=&#34;link&#34; href=&#34;https://github.com/ctyldsley/rg-dds-overdrive&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;ctyldsley 的原版&lt;/a&gt; 基础上做了个带双屏调节界面的 &lt;a class=&#34;link&#34; href=&#34;https://github.com/bestoko/rg-dds-overdrive-ksu&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;DDS Overdrive&lt;/a&gt;，原理和显示器上的 OD 类似。&lt;/p&gt;
+&lt;p&gt;LCD 的像素从一个亮度变到另一个亮度需要时间。比如从深灰变到浅灰，如果这一帧先给一个比浅灰更亮的值，下一帧再恢复到浅灰，像素就有机会更快接近目标亮度。&lt;/p&gt;
+&lt;p&gt;具体做法是在 Android 负责合成画面的 SurfaceFlinger 里比较前后两帧，根据像素变化查表做补偿。这样不用给每个模拟器单独加滤镜。算法和标定表沿用了原版，通道修正来自 &lt;a class=&#34;link&#34; href=&#34;https://github.com/Shigarui/rg-dds-overdrive-Shig&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;Shigarui 的分支&lt;/a&gt;。上下屏共用上屏的标定表，补偿强度可以分开调。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://bestoko.cc/p/gadgets/DDS-Overdrive.png&#34;
+	width=&#34;2048&#34;
+	height=&#34;2160&#34;
+	srcset=&#34;https://bestoko.cc/p/gadgets/DDS-Overdrive_hu_b1e19376b852a5ae.png 480w, https://bestoko.cc/p/gadgets/DDS-Overdrive_hu_65d5ebf89dc0938d.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;DDS Overdrive 运动测试和上下屏补偿强度设置&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;94&#34;
+		data-flex-basis=&#34;227px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;我用手机拍了段 &lt;a class=&#34;link&#34; href=&#34;https://github.com/bestoko/rg-dds-overdrive-ksu/releases/download/V1.0/RG-DDS-Overdrive-Top-Display-1080p120.mp4&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;120 fps 的上屏对比视频&lt;/a&gt;，前 10 秒是原厂效果，后面开到 115%。慢放看移动色块的边缘，能看到部分拖尾变短了。纯黑和纯白之间的变化基本没什么改善，因为已经没有余量再往亮或暗的方向补了。强度开太高还会出现反向拖影，日常可以先从 75% 试起。&lt;/p&gt;
+&lt;p&gt;这个模块比较挑固件，V1.0 只适配 V1.6.27 对应的原厂 SurfaceFlinger。开启补偿后会强制走 GPU 合成，可能增加耗电和每帧的处理时间。改动系统合成器也有黑屏风险，升级固件前记得先卸载模块并重启。&lt;/p&gt;
+&lt;h2 id=&#34;优化美化&#34;&gt;优化美化
+&lt;/h2&gt;&lt;p&gt;装了 &lt;a class=&#34;link&#34; href=&#34;https://www.bilibili.com/video/BV1mBU8zBECV/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;3DSLauncher&lt;/a&gt; 作为默认启动器，开机和按 Home 键回桌面看到的都是仿 3DS 的菜单。为了配套，又做了个 &lt;strong&gt;DDS 3DS Boot&lt;/strong&gt;，把开机动画也换成了 3DS 的，上屏显示 3DS 标志和红色波纹，下屏显示 Nintendo 标志。&lt;/p&gt;
+&lt;p&gt;原厂掌机设置里的主题选择也改了一下。装上 &lt;strong&gt;DDS-Themes&lt;/strong&gt; 后，在下屏的「显示 → 主题设置」里就能切换双屏主题，重启后会保留上次的选择。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://bestoko.cc/p/gadgets/DDS-Themes-Cyberpunk.png&#34;
+	width=&#34;2048&#34;
+	height=&#34;2160&#34;
+	srcset=&#34;https://bestoko.cc/p/gadgets/DDS-Themes-Cyberpunk_hu_66846ac219f39ae5.png 480w, https://bestoko.cc/p/gadgets/DDS-Themes-Cyberpunk_hu_975461a0826b9f.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;DDS-Themes 的赛博朋克双屏主题&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;94&#34;
+		data-flex-basis=&#34;227px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;这两个模块和前面的 DDS-Color 都放在 &lt;a class=&#34;link&#34; href=&#34;https://github.com/bestoko/RG-DDS-Modules&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;RG-DDS-Modules&lt;/a&gt; 里。剩下几个主要是解决平时用下来碰到的小问题。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;DDS-Focus&lt;/strong&gt;。有时在下屏点完快捷菜单，回到游戏按 A，结果打开了桌面上的应用。菜单关闭时检查一下两块屏的前台应用，如果都没变，就把手柄焦点还给上屏游戏。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;DDS-PowerGuard&lt;/strong&gt;。侧躺着玩容易碰到右侧的电源键。加了个下拉快捷开关，打开后亮屏时短按电源键不会息屏。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;DDS-Power&lt;/strong&gt;。把电源菜单改成了双屏显示，长按电源键半秒，上屏显示说明，下屏用方向键或摇杆选，A 确认、B 返回。合盖后也会拦截电源键，避免误唤醒。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;DDS USB Guard&lt;/strong&gt;。连电脑调试时发现，有时 USB 2.0 标准数据口（SDP）已经连好了，掌机的输入限流还停在 100 mA。模块检测到后会尝试调到 500 mA，ADB 可以继续用，不过边玩边充还是可能掉电。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;DDS-PlayDS&lt;/strong&gt;。Google Play 会根据设备声明的硬件功能判断应用是否兼容。这个模块补上了手柄声明，也保留了定位和摄像头声明。实际需要调用这些硬件的应用仍然可能用不了。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;模拟器这边也做了些修改。Azahar Plus 和 RF 在游戏里按返回键调出的侧栏还有不少英文，就做了个 &lt;strong&gt;Azahar 简中补全&lt;/strong&gt;，把副屏管理、联机、按键映射等菜单里漏掉的部分翻译了一下。&lt;/p&gt;
+&lt;p&gt;玩《逆转裁判》4、5、6 时，即使把模拟器内部分辨率开到三倍，文字还是糊的。因为字本身就是低分辨率的贴图，所以给这三作的 3DS 汉化版分别做了高清文字替换包，用 Azahar Plus 的自定义纹理功能加载，立绘和背景保持原样。&lt;/p&gt;
+&lt;p&gt;原版文字&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://bestoko.cc/p/gadgets/AA4-off.png&#34;
+	width=&#34;1200&#34;
+	height=&#34;720&#34;
+	srcset=&#34;https://bestoko.cc/p/gadgets/AA4-off_hu_a17356406e5c5abf.png 480w, https://bestoko.cc/p/gadgets/AA4-off_hu_aebfa82b537ba9d9.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;逆转裁判 4 原版文字&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;166&#34;
+		data-flex-basis=&#34;400px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;换上高清文字贴图后&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://bestoko.cc/p/gadgets/AA4-on.png&#34;
+	width=&#34;1200&#34;
+	height=&#34;720&#34;
+	srcset=&#34;https://bestoko.cc/p/gadgets/AA4-on_hu_c05aaea97c3b76ed.png 480w, https://bestoko.cc/p/gadgets/AA4-on_hu_3fefb6ddb723563.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;逆转裁判 4 高清文字补丁&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;166&#34;
+		data-flex-basis=&#34;400px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;另外还整理了 15 款 Switch 游戏的 &lt;strong&gt;Eden Duo 下屏伴侣包&lt;/strong&gt;，主要是补简中、修正下屏的 4:3 显示比例，以及针对上屏 1200 × 720 的分辨率做一些文字锐化。&lt;/p&gt;
+&lt;h3 id=&#34;双屏截图和回录&#34;&gt;双屏截图和回录
+&lt;/h3&gt;&lt;p&gt;写这些项目的说明时经常要截上下两块屏，分开截再拼图比较麻烦，就做了个 &lt;a class=&#34;link&#34; href=&#34;https://github.com/bestoko/DDS-Shot&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;DDS Shot&lt;/a&gt;，绑定到机身的 AI 键上。短按一次就能把两块屏截下来，直接拼成一张图，也可以套上 DDS 的机身外壳。仓库里那些冰川白的双屏截图就是这么来的。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://bestoko.cc/p/gadgets/DDS-Shot.png&#34;
+	width=&#34;2048&#34;
+	height=&#34;2160&#34;
+	srcset=&#34;https://bestoko.cc/p/gadgets/DDS-Shot_hu_e1df2133888ea0b.png 480w, https://bestoko.cc/p/gadgets/DDS-Shot_hu_99a1b2c65d1a7620.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;DDS Shot 合成的冰川白双屏截图&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;94&#34;
+		data-flex-basis=&#34;227px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;另外加了个即时回录。开启后会在后台循环缓存最近 30 秒的画面，想保存的时候长按 AI 键两秒就行。普通版用 Shizuku 的 Shell 权限就够了，不需要 Root。回录默认关闭，手动打开后退出游戏也会继续录，用完要记得关。&lt;/p&gt;
+&lt;p&gt;后来在 Eden Duo 上遇到一个问题，按 AI 键截图会导致游戏暂停。原厂的按键绑定是通过启动应用来触发的，模拟器丢了焦点就会暂停游戏。于是又做了个 &lt;a class=&#34;link&#34; href=&#34;https://github.com/bestoko/DDS-Shot/tree/codex/dds-shot-enhanced&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;增强版&lt;/a&gt;，用 KernelSU 后台服务直接监听按键，截图时不用再把应用切到前台。增强版还可以给回录设白名单，定时检查前台应用，退出白名单里的模拟器后就停止回录、清空缓存，省得一直在后台录。&lt;/p&gt;
+&lt;h2 id=&#34;题外话&#34;&gt;题外话
+&lt;/h2&gt;&lt;p&gt;感谢 AI，让我多少能忍受寨机厂这些大大小小的毛病，还能从修修补补的过程中找到点游戏之外的乐趣。&lt;/p&gt;
+&lt;p&gt;不过还是希望明年的自己少买点电子垃圾。&lt;/p&gt;
+</description>
+        </item>
+        <item>
         <title>主力机换到iOS的这半年</title>
-        <link>http://localhost:1313/p/androidios/</link>
+        <link>https://bestoko.cc/p/androidios/</link>
         <pubDate>Thu, 01 May 2025 23:00:00 +0800</pubDate>
         
-        <guid>http://localhost:1313/p/androidios/</guid>
-        <description>&lt;img src="http://localhost:1313/p/androidios/Android2iOS.jpg" alt="Featured image of post 主力机换到iOS的这半年" /&gt;&lt;h2 id=&#34;契机&#34;&gt;契机
+        <guid>https://bestoko.cc/p/androidios/</guid>
+        <description>&lt;img src="https://bestoko.cc/p/androidios/Android2iOS.jpg" alt="Featured image of post 主力机换到iOS的这半年" /&gt;&lt;h2 id=&#34;契机&#34;&gt;契机
 &lt;/h2&gt;&lt;p&gt;首先我得承认去年的 wwdc 上 Apple Intelligence（Apple AI）画的大饼确实吸引了我，一直用一加玩机的我也不觉得在各家手机厂商都在积极拥抱ai的情况下，日后折腾的体验会比厂商调教的更顺手。虽然中文苹果智能真正落地兑现还是今年4月的事情，黑五有了优惠后就咬咬牙入了日版的16PM（当然是256G丐版 我可接受不了苹果比金子还贵的存储定价）。至今用了也差不多半年时间，也差不多不带偏见可以写写自己从 Android 换到 iOS 的感受了。&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/androidios/jd.PNG&#34;
+&lt;p&gt;&lt;img src=&#34;https://bestoko.cc/p/androidios/jd.PNG&#34;
 	width=&#34;1320&#34;
 	height=&#34;2698&#34;
-	srcset=&#34;http://localhost:1313/p/androidios/jd_hu_899430107a4357a8.PNG 480w, http://localhost:1313/p/androidios/jd_hu_5516fc4b2bc7a320.PNG 1024w&#34;
+	srcset=&#34;https://bestoko.cc/p/androidios/jd_hu_899430107a4357a8.PNG 480w, https://bestoko.cc/p/androidios/jd_hu_5516fc4b2bc7a320.PNG 1024w&#34;
 	loading=&#34;lazy&#34;
 	
 	
@@ -43,18 +233,18 @@
         </item>
         <item>
         <title>2023年该如何愉快的玩机 (一加Ace2 Pro为例)</title>
-        <link>http://localhost:1313/p/oneplus_ace2_pro/</link>
+        <link>https://bestoko.cc/p/oneplus_ace2_pro/</link>
         <pubDate>Thu, 31 Aug 2023 10:10:01 +0800</pubDate>
         
-        <guid>http://localhost:1313/p/oneplus_ace2_pro/</guid>
-        <description>&lt;img src="http://localhost:1313/p/oneplus_ace2_pro/oneplus-new-logo-scaled.jpg" alt="Featured image of post 2023年该如何愉快的玩机 (一加Ace2 Pro为例)" /&gt;&lt;h2 id=&#34;前言&#34;&gt;前言
+        <guid>https://bestoko.cc/p/oneplus_ace2_pro/</guid>
+        <description>&lt;img src="https://bestoko.cc/p/oneplus_ace2_pro/oneplus-new-logo-scaled.jpg" alt="Featured image of post 2023年该如何愉快的玩机 (一加Ace2 Pro为例)" /&gt;&lt;h2 id=&#34;前言&#34;&gt;前言
 &lt;/h2&gt;&lt;p&gt;三年以前，我用的手机是一加8，彼时经过一加5时期的瞎折腾，初入玩机大门。为方便自查也方便同我一样的小白使用方便，写过一篇&lt;/p&gt;
 &lt;p&gt;&lt;a class=&#34;link&#34; href=&#34;https://bestoko.cc/p/oneplus8/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
     &gt;《一加8的Android 11 折腾指南》&lt;/a&gt; 以为挂这里不会有什么人看，没想到竟然也帮到了不少人。&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/oneplus_ace2_pro/op8share.png&#34;
+&lt;p&gt;&lt;img src=&#34;https://bestoko.cc/p/oneplus_ace2_pro/op8share.png&#34;
 	width=&#34;319&#34;
 	height=&#34;483&#34;
-	srcset=&#34;http://localhost:1313/p/oneplus_ace2_pro/op8share_hu_85b43e9d7e5bbfce.png 480w, http://localhost:1313/p/oneplus_ace2_pro/op8share_hu_2c9373c6f1de0db2.png 1024w&#34;
+	srcset=&#34;https://bestoko.cc/p/oneplus_ace2_pro/op8share_hu_85b43e9d7e5bbfce.png 480w, https://bestoko.cc/p/oneplus_ace2_pro/op8share_hu_2c9373c6f1de0db2.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
 		alt=&#34;分享记录&#34;
@@ -91,10 +281,10 @@
 &lt;li&gt;
 &lt;p&gt;安装 KernelFlasher 并赋予 Root 权限&lt;/p&gt;
 &lt;p&gt;在已挂载槽位，点击刷入AK3压缩包，刷入对应的Anykernel3.zip即可。&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/oneplus_ace2_pro/AK3.png&#34;
+&lt;p&gt;&lt;img src=&#34;https://bestoko.cc/p/oneplus_ace2_pro/AK3.png&#34;
 	width=&#34;762&#34;
 	height=&#34;605&#34;
-	srcset=&#34;http://localhost:1313/p/oneplus_ace2_pro/AK3_hu_4e07bd912e261162.png 480w, http://localhost:1313/p/oneplus_ace2_pro/AK3_hu_df04cd7ae5eba841.png 1024w&#34;
+	srcset=&#34;https://bestoko.cc/p/oneplus_ace2_pro/AK3_hu_4e07bd912e261162.png 480w, https://bestoko.cc/p/oneplus_ace2_pro/AK3_hu_df04cd7ae5eba841.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
 		alt=&#34;AK3&#34;
@@ -120,10 +310,10 @@
 &lt;/li&gt;
 &lt;/ol&gt;
 &lt;h2 id=&#34;我使用的部分模块截图&#34;&gt;我使用的部分模块截图
-&lt;/h2&gt;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/oneplus_ace2_pro/KSU1.png&#34;
+&lt;/h2&gt;&lt;p&gt;&lt;img src=&#34;https://bestoko.cc/p/oneplus_ace2_pro/KSU1.png&#34;
 	width=&#34;1240&#34;
 	height=&#34;2772&#34;
-	srcset=&#34;http://localhost:1313/p/oneplus_ace2_pro/KSU1_hu_c63633a356b9179b.png 480w, http://localhost:1313/p/oneplus_ace2_pro/KSU1_hu_20720b9358b81ddd.png 1024w&#34;
+	srcset=&#34;https://bestoko.cc/p/oneplus_ace2_pro/KSU1_hu_c63633a356b9179b.png 480w, https://bestoko.cc/p/oneplus_ace2_pro/KSU1_hu_20720b9358b81ddd.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
 		alt=&#34;KernelSU&#34;
@@ -134,10 +324,10 @@
 		data-flex-basis=&#34;107px&#34;
 	
 &gt;
-&lt;img src=&#34;http://localhost:1313/p/oneplus_ace2_pro/KSU2.png&#34;
+&lt;img src=&#34;https://bestoko.cc/p/oneplus_ace2_pro/KSU2.png&#34;
 	width=&#34;1240&#34;
 	height=&#34;2772&#34;
-	srcset=&#34;http://localhost:1313/p/oneplus_ace2_pro/KSU2_hu_4a9019bd5fe7b17b.png 480w, http://localhost:1313/p/oneplus_ace2_pro/KSU2_hu_48179a81484006da.png 1024w&#34;
+	srcset=&#34;https://bestoko.cc/p/oneplus_ace2_pro/KSU2_hu_4a9019bd5fe7b17b.png 480w, https://bestoko.cc/p/oneplus_ace2_pro/KSU2_hu_48179a81484006da.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
 		alt=&#34;KernelSU&#34;
@@ -148,10 +338,10 @@
 		data-flex-basis=&#34;107px&#34;
 	
 &gt;
-&lt;img src=&#34;http://localhost:1313/p/oneplus_ace2_pro/KSU%E6%A8%A1%E5%9D%971.png&#34;
+&lt;img src=&#34;https://bestoko.cc/p/oneplus_ace2_pro/KSU%E6%A8%A1%E5%9D%971.png&#34;
 	width=&#34;1240&#34;
 	height=&#34;2772&#34;
-	srcset=&#34;http://localhost:1313/p/oneplus_ace2_pro/KSU%E6%A8%A1%E5%9D%971_hu_21143b0044357ecf.png 480w, http://localhost:1313/p/oneplus_ace2_pro/KSU%E6%A8%A1%E5%9D%971_hu_2d5f9d0df0f97f73.png 1024w&#34;
+	srcset=&#34;https://bestoko.cc/p/oneplus_ace2_pro/KSU%E6%A8%A1%E5%9D%971_hu_21143b0044357ecf.png 480w, https://bestoko.cc/p/oneplus_ace2_pro/KSU%E6%A8%A1%E5%9D%971_hu_2d5f9d0df0f97f73.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
 		alt=&#34;KernelSU&#34;
@@ -162,10 +352,10 @@
 		data-flex-basis=&#34;107px&#34;
 	
 &gt;
-&lt;img src=&#34;http://localhost:1313/p/oneplus_ace2_pro/KSU%E6%A8%A1%E5%9D%972.png&#34;
+&lt;img src=&#34;https://bestoko.cc/p/oneplus_ace2_pro/KSU%E6%A8%A1%E5%9D%972.png&#34;
 	width=&#34;1240&#34;
 	height=&#34;2772&#34;
-	srcset=&#34;http://localhost:1313/p/oneplus_ace2_pro/KSU%E6%A8%A1%E5%9D%972_hu_e5a541111ac8941c.png 480w, http://localhost:1313/p/oneplus_ace2_pro/KSU%E6%A8%A1%E5%9D%972_hu_c6da5ea424d24cc7.png 1024w&#34;
+	srcset=&#34;https://bestoko.cc/p/oneplus_ace2_pro/KSU%E6%A8%A1%E5%9D%972_hu_e5a541111ac8941c.png 480w, https://bestoko.cc/p/oneplus_ace2_pro/KSU%E6%A8%A1%E5%9D%972_hu_c6da5ea424d24cc7.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
 		alt=&#34;KernelSU&#34;
@@ -176,10 +366,10 @@
 		data-flex-basis=&#34;107px&#34;
 	
 &gt;
-&lt;img src=&#34;http://localhost:1313/p/oneplus_ace2_pro/KSU%E6%A8%A1%E5%9D%973.png&#34;
+&lt;img src=&#34;https://bestoko.cc/p/oneplus_ace2_pro/KSU%E6%A8%A1%E5%9D%973.png&#34;
 	width=&#34;1240&#34;
 	height=&#34;2772&#34;
-	srcset=&#34;http://localhost:1313/p/oneplus_ace2_pro/KSU%E6%A8%A1%E5%9D%973_hu_96686ae14b8fb139.png 480w, http://localhost:1313/p/oneplus_ace2_pro/KSU%E6%A8%A1%E5%9D%973_hu_31df1179115f1e62.png 1024w&#34;
+	srcset=&#34;https://bestoko.cc/p/oneplus_ace2_pro/KSU%E6%A8%A1%E5%9D%973_hu_96686ae14b8fb139.png 480w, https://bestoko.cc/p/oneplus_ace2_pro/KSU%E6%A8%A1%E5%9D%973_hu_31df1179115f1e62.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
 		alt=&#34;KernelSU&#34;
@@ -190,10 +380,10 @@
 		data-flex-basis=&#34;107px&#34;
 	
 &gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/oneplus_ace2_pro/LSPosed.png&#34;
+&lt;p&gt;&lt;img src=&#34;https://bestoko.cc/p/oneplus_ace2_pro/LSPosed.png&#34;
 	width=&#34;1240&#34;
 	height=&#34;2772&#34;
-	srcset=&#34;http://localhost:1313/p/oneplus_ace2_pro/LSPosed_hu_c8e38719e66c6e82.png 480w, http://localhost:1313/p/oneplus_ace2_pro/LSPosed_hu_afaaaff8d6b71fbc.png 1024w&#34;
+	srcset=&#34;https://bestoko.cc/p/oneplus_ace2_pro/LSPosed_hu_c8e38719e66c6e82.png 480w, https://bestoko.cc/p/oneplus_ace2_pro/LSPosed_hu_afaaaff8d6b71fbc.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
 		alt=&#34;LSPosed&#34;
@@ -204,10 +394,10 @@
 		data-flex-basis=&#34;107px&#34;
 	
 &gt;
-&lt;img src=&#34;http://localhost:1313/p/oneplus_ace2_pro/LSPosed%E6%A8%A1%E5%9D%97.png&#34;
+&lt;img src=&#34;https://bestoko.cc/p/oneplus_ace2_pro/LSPosed%E6%A8%A1%E5%9D%97.png&#34;
 	width=&#34;1240&#34;
 	height=&#34;2772&#34;
-	srcset=&#34;http://localhost:1313/p/oneplus_ace2_pro/LSPosed%E6%A8%A1%E5%9D%97_hu_36a152c4fcc34d74.png 480w, http://localhost:1313/p/oneplus_ace2_pro/LSPosed%E6%A8%A1%E5%9D%97_hu_c15d7bf2d7c0c3a0.png 1024w&#34;
+	srcset=&#34;https://bestoko.cc/p/oneplus_ace2_pro/LSPosed%E6%A8%A1%E5%9D%97_hu_36a152c4fcc34d74.png 480w, https://bestoko.cc/p/oneplus_ace2_pro/LSPosed%E6%A8%A1%E5%9D%97_hu_c15d7bf2d7c0c3a0.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
 		alt=&#34;LSPosed&#34;
@@ -227,11 +417,11 @@
         </item>
         <item>
         <title>为Android Kernel Log添加时间戳</title>
-        <link>http://localhost:1313/p/kernellogaddtime/</link>
+        <link>https://bestoko.cc/p/kernellogaddtime/</link>
         <pubDate>Wed, 22 Jun 2022 23:00:00 +0800</pubDate>
         
-        <guid>http://localhost:1313/p/kernellogaddtime/</guid>
-        <description>&lt;img src="http://localhost:1313/p/kernellogaddtime/Linux-Kernel.jpg" alt="Featured image of post 为Android Kernel Log添加时间戳" /&gt;&lt;p&gt;将下面的代码保存为kernel.py, 加入可执行权限， 执行./kernel.py -i kernel_log -o kernel.txt , 打开kernel.txt 就可以看到（与android logcat -v time一样的）时间戳&lt;/p&gt;
+        <guid>https://bestoko.cc/p/kernellogaddtime/</guid>
+        <description>&lt;img src="https://bestoko.cc/p/kernellogaddtime/Linux-Kernel.jpg" alt="Featured image of post 为Android Kernel Log添加时间戳" /&gt;&lt;p&gt;将下面的代码保存为kernel.py, 加入可执行权限， 执行./kernel.py -i kernel_log -o kernel.txt , 打开kernel.txt 就可以看到（与android logcat -v time一样的）时间戳&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;div class=&#34;chroma&#34;&gt;
 &lt;table class=&#34;lntable&#34;&gt;&lt;tr&gt;&lt;td class=&#34;lntd&#34;&gt;
 &lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code&gt;&lt;span class=&#34;lnt&#34;&gt;  1
@@ -452,11 +642,11 @@
         </item>
         <item>
         <title>MTK 平台 Camera HAL3 相关模块的代码路径</title>
-        <link>http://localhost:1313/p/mtkcamerahal3modules/</link>
+        <link>https://bestoko.cc/p/mtkcamerahal3modules/</link>
         <pubDate>Wed, 15 Jun 2022 20:00:00 +0800</pubDate>
         
-        <guid>http://localhost:1313/p/mtkcamerahal3modules/</guid>
-        <description>&lt;img src="http://localhost:1313/p/mtkcamerahal3modules/HAL3.png" alt="Featured image of post MTK 平台 Camera HAL3 相关模块的代码路径" /&gt;&lt;table&gt;
+        <guid>https://bestoko.cc/p/mtkcamerahal3modules/</guid>
+        <description>&lt;img src="https://bestoko.cc/p/mtkcamerahal3modules/HAL3.png" alt="Featured image of post MTK 平台 Camera HAL3 相关模块的代码路径" /&gt;&lt;table&gt;
   &lt;thead&gt;
       &lt;tr&gt;
           &lt;th&gt;Camera 相关模块&lt;/th&gt;
@@ -534,15 +724,15 @@
         </item>
         <item>
         <title>Android平台架构学习笔记</title>
-        <link>http://localhost:1313/p/android-framework/</link>
+        <link>https://bestoko.cc/p/android-framework/</link>
         <pubDate>Thu, 03 Mar 2022 20:00:00 +0800</pubDate>
         
-        <guid>http://localhost:1313/p/android-framework/</guid>
-        <description>&lt;img src="http://localhost:1313/p/android-framework/android-logo.png" alt="Featured image of post Android平台架构学习笔记" /&gt;&lt;h2 id=&#34;平台架构&#34;&gt;平台架构
-&lt;/h2&gt;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/android-framework/android-stack_2x.png&#34;
+        <guid>https://bestoko.cc/p/android-framework/</guid>
+        <description>&lt;img src="https://bestoko.cc/p/android-framework/android-logo.png" alt="Featured image of post Android平台架构学习笔记" /&gt;&lt;h2 id=&#34;平台架构&#34;&gt;平台架构
+&lt;/h2&gt;&lt;p&gt;&lt;img src=&#34;https://bestoko.cc/p/android-framework/android-stack_2x.png&#34;
 	width=&#34;1384&#34;
 	height=&#34;2038&#34;
-	srcset=&#34;http://localhost:1313/p/android-framework/android-stack_2x_hu_d12eb78839e89c7b.png 480w, http://localhost:1313/p/android-framework/android-stack_2x_hu_f68c0d53df401d9c.png 1024w&#34;
+	srcset=&#34;https://bestoko.cc/p/android-framework/android-stack_2x_hu_d12eb78839e89c7b.png 480w, https://bestoko.cc/p/android-framework/android-stack_2x_hu_f68c0d53df401d9c.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
 	
@@ -686,11 +876,11 @@
         </item>
         <item>
         <title>一加8的Android 11 折腾指南</title>
-        <link>http://localhost:1313/p/oneplus8/</link>
+        <link>https://bestoko.cc/p/oneplus8/</link>
         <pubDate>Wed, 28 Oct 2020 09:00:01 +0800</pubDate>
         
-        <guid>http://localhost:1313/p/oneplus8/</guid>
-        <description>&lt;img src="http://localhost:1313/p/oneplus8/onepluslogo.jpg" alt="Featured image of post 一加8的Android 11 折腾指南" /&gt;&lt;h1 id=&#34;准备工作&#34;&gt;准备工作
+        <guid>https://bestoko.cc/p/oneplus8/</guid>
+        <description>&lt;img src="https://bestoko.cc/p/oneplus8/onepluslogo.jpg" alt="Featured image of post 一加8的Android 11 折腾指南" /&gt;&lt;h1 id=&#34;准备工作&#34;&gt;准备工作
 &lt;/h1&gt;&lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;解锁Bootloader且打开USB调试的一加8&lt;/p&gt;
@@ -774,10 +964,10 @@
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/oneplus8/op8info.jpg&#34;
+&lt;p&gt;&lt;img src=&#34;https://bestoko.cc/p/oneplus8/op8info.jpg&#34;
 	width=&#34;1080&#34;
 	height=&#34;2400&#34;
-	srcset=&#34;http://localhost:1313/p/oneplus8/op8info_hu_8d74a0d8beb7876b.jpg 480w, http://localhost:1313/p/oneplus8/op8info_hu_f9e8f7e0e015a2a5.jpg 1024w&#34;
+	srcset=&#34;https://bestoko.cc/p/oneplus8/op8info_hu_8d74a0d8beb7876b.jpg 480w, https://bestoko.cc/p/oneplus8/op8info_hu_f9e8f7e0e015a2a5.jpg 1024w&#34;
 	loading=&#34;lazy&#34;
 	
 		alt=&#34;op8info&#34;
@@ -788,10 +978,10 @@
 		data-flex-basis=&#34;108px&#34;
 	
 &gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/oneplus8/op8magisk1.jpg&#34;
+&lt;p&gt;&lt;img src=&#34;https://bestoko.cc/p/oneplus8/op8magisk1.jpg&#34;
 	width=&#34;1080&#34;
 	height=&#34;2400&#34;
-	srcset=&#34;http://localhost:1313/p/oneplus8/op8magisk1_hu_d0203a6ccfb444a4.jpg 480w, http://localhost:1313/p/oneplus8/op8magisk1_hu_7a781abe761c60d3.jpg 1024w&#34;
+	srcset=&#34;https://bestoko.cc/p/oneplus8/op8magisk1_hu_d0203a6ccfb444a4.jpg 480w, https://bestoko.cc/p/oneplus8/op8magisk1_hu_7a781abe761c60d3.jpg 1024w&#34;
 	loading=&#34;lazy&#34;
 	
 		alt=&#34;op8magisk1&#34;
@@ -802,10 +992,10 @@
 		data-flex-basis=&#34;108px&#34;
 	
 &gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/oneplus8/op8magisk2.jpg&#34;
+&lt;p&gt;&lt;img src=&#34;https://bestoko.cc/p/oneplus8/op8magisk2.jpg&#34;
 	width=&#34;1080&#34;
 	height=&#34;2400&#34;
-	srcset=&#34;http://localhost:1313/p/oneplus8/op8magisk2_hu_a4a5fc19099f339f.jpg 480w, http://localhost:1313/p/oneplus8/op8magisk2_hu_ed4a925312ed9577.jpg 1024w&#34;
+	srcset=&#34;https://bestoko.cc/p/oneplus8/op8magisk2_hu_a4a5fc19099f339f.jpg 480w, https://bestoko.cc/p/oneplus8/op8magisk2_hu_ed4a925312ed9577.jpg 1024w&#34;
 	loading=&#34;lazy&#34;
 	
 		alt=&#34;op8magisk2&#34;
@@ -816,10 +1006,10 @@
 		data-flex-basis=&#34;108px&#34;
 	
 &gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/oneplus8/op8edxposed.jpg&#34;
+&lt;p&gt;&lt;img src=&#34;https://bestoko.cc/p/oneplus8/op8edxposed.jpg&#34;
 	width=&#34;1080&#34;
 	height=&#34;2400&#34;
-	srcset=&#34;http://localhost:1313/p/oneplus8/op8edxposed_hu_59a4e06792f9df86.jpg 480w, http://localhost:1313/p/oneplus8/op8edxposed_hu_c596c0e49186055b.jpg 1024w&#34;
+	srcset=&#34;https://bestoko.cc/p/oneplus8/op8edxposed_hu_59a4e06792f9df86.jpg 480w, https://bestoko.cc/p/oneplus8/op8edxposed_hu_c596c0e49186055b.jpg 1024w&#34;
 	loading=&#34;lazy&#34;
 	
 		alt=&#34;op8edxposed&#34;
